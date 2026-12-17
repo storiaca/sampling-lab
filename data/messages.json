@@ -1,0 +1,106 @@
+[
+  {
+    "id": "m01",
+    "difficulty": "easy",
+    "message": "Load 48213 pickup Dallas TX tomorrow 8am, delivery Atlanta GA Friday 2pm. All good.",
+    "expected": {
+      "loadNumber": "48213",
+      "pickupLocation": "Dallas TX",
+      "pickupTime": "tomorrow 8am",
+      "deliveryLocation": "Atlanta GA",
+      "deliveryTime": "Friday 2pm",
+      "issue": "none"
+    }
+  },
+  {
+    "id": "m02",
+    "difficulty": "easy",
+    "message": "Hey, load #77120 - I'm running about 2 hours late to the Memphis receiver, traffic on I-40.",
+    "expected": {
+      "loadNumber": "77120",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Memphis",
+      "deliveryTime": null,
+      "issue": "late"
+    }
+  },
+  {
+    "id": "m03",
+    "difficulty": "easy",
+    "message": "What time is my check-in for load 5509 at the Chicago warehouse on Monday?",
+    "expected": {
+      "loadNumber": "5509",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Chicago",
+      "deliveryTime": "Monday",
+      "issue": "check_time"
+    }
+  },
+  {
+    "id": "m04",
+    "difficulty": "hard",
+    "message": "been sitting here 4 hrs, they still havent unloaded me",
+    "expected": {
+      "loadNumber": null,
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "detention"
+    }
+  },
+  {
+    "id": "m05",
+    "difficulty": "hard",
+    "message": "Broker here: pickup Houston 06:00 Tue, but shipper says earlier slot 04:30 Tue is open. Ref 90341. Which one?",
+    "expected": {
+      "loadNumber": "90341",
+      "pickupLocation": "Houston",
+      "pickupTime": "06:00 Tue",
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "check_time"
+    }
+  },
+  {
+    "id": "m06",
+    "difficulty": "hard",
+    "message": "reefer unit died near Nashvile, waiting for roadside. load 33781",
+    "expected": {
+      "loadNumber": "33781",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "breakdown"
+    }
+  },
+  {
+    "id": "m07",
+    "difficulty": "hard",
+    "message": "Can you send me the rate confirmation?",
+    "expected": {
+      "loadNumber": null,
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "other"
+    }
+  },
+  {
+    "id": "m08",
+    "difficulty": "easy",
+    "message": "Load 61002: picked up in Denver CO at 7:15am today, heading to Phoenix AZ, ETA Thursday 10am.",
+    "expected": {
+      "loadNumber": "61002",
+      "pickupLocation": "Denver CO",
+      "pickupTime": "7:15am today",
+      "deliveryLocation": "Phoenix AZ",
+      "deliveryTime": "Thursday 10am",
+      "issue": "none"
+    }
+  }
+]
