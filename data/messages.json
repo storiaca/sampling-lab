@@ -102,5 +102,161 @@
       "deliveryTime": "Thursday 10am",
       "issue": "none"
     }
+  },
+  {
+    "id": "m09",
+    "difficulty": "easy",
+    "message": "Load 70455 delivered in Kansas City MO at 3:40pm today. Empty and ready.",
+    "expected": {
+      "loadNumber": "70455",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Kansas City MO",
+      "deliveryTime": "3:40pm today",
+      "issue": "none"
+    }
+  },
+  {
+    "id": "m10",
+    "difficulty": "easy",
+    "message": "Load 22874 broke down, coolant leak. Truck is at the shop, I'll update you.",
+    "expected": {
+      "loadNumber": "22874",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "breakdown"
+    }
+  },
+  {
+    "id": "m11",
+    "difficulty": "easy",
+    "message": "Load 50318: at the receiver in Savannah GA since my 7am appointment, still no door. 3 hours now.",
+    "expected": {
+      "loadNumber": "50318",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Savannah GA",
+      "deliveryTime": "7am",
+      "issue": "detention"
+    }
+  },
+  {
+    "id": "m12",
+    "difficulty": "easy",
+    "message": "Load 81240, what is the pickup appointment at the Fresno CA shipper tomorrow?",
+    "expected": {
+      "loadNumber": "81240",
+      "pickupLocation": "Fresno CA",
+      "pickupTime": "tomorrow",
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "check_time"
+    }
+  },
+  {
+    "id": "m13",
+    "difficulty": "easy",
+    "message": "Load 39907 - I'll be late for my pickup in Omaha NE, about 45 min behind.",
+    "expected": {
+      "loadNumber": "39907",
+      "pickupLocation": "Omaha NE",
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "late"
+    }
+  },
+  {
+    "id": "m14",
+    "difficulty": "easy",
+    "message": "Load 12650 pickup Reno NV Wednesday 9am, deliver Boise ID Thursday 7am. Confirmed.",
+    "expected": {
+      "loadNumber": "12650",
+      "pickupLocation": "Reno NV",
+      "pickupTime": "Wednesday 9am",
+      "deliveryLocation": "Boise ID",
+      "deliveryTime": "Thursday 7am",
+      "issue": "none"
+    }
+  },
+  {
+    "id": "m15",
+    "difficulty": "hard",
+    "message": "on my way to the receiver in el paso, gonna be like 2 hrs behind, 10-4",
+    "expected": {
+      "loadNumber": null,
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "el paso",
+      "deliveryTime": null,
+      "issue": "late"
+    }
+  },
+  {
+    "id": "m16",
+    "difficulty": "hard",
+    "message": "Load 44518, appt in Charlotte NC is 2pm but I won't make it till 4:30pm.",
+    "expected": {
+      "loadNumber": "44518",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Charlotte NC",
+      "deliveryTime": "2pm",
+      "issue": "late"
+    }
+  },
+  {
+    "id": "m17",
+    "difficulty": "hard",
+    "message": "lod 60217 pikup Lousivlle KY tmrw 5am deliver to Indianapolis IN fri am",
+    "expected": {
+      "loadNumber": "60217",
+      "pickupLocation": "Lousivlle KY",
+      "pickupTime": "tmrw 5am",
+      "deliveryLocation": "Indianapolis IN",
+      "deliveryTime": "fri am",
+      "issue": "none"
+    }
+  },
+  {
+    "id": "m18",
+    "difficulty": "hard",
+    "message": "Trailer 5312, door 14 in Bentonville. Been here since 6am and nobody's loading me.",
+    "expected": {
+      "loadNumber": null,
+      "pickupLocation": "Bentonville",
+      "pickupTime": null,
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "detention"
+    }
+  },
+  {
+    "id": "m19",
+    "difficulty": "hard",
+    "message": "load 90877 ya descargué en Laredo, todo bien",
+    "expected": {
+      "loadNumber": "90877",
+      "pickupLocation": null,
+      "pickupTime": null,
+      "deliveryLocation": "Laredo",
+      "deliveryTime": null,
+      "issue": "none"
+    }
+  },
+  {
+    "id": "m20",
+    "difficulty": "hard",
+    "message": "Shipper cancelled ref 55102, the Tulsa pickup tomorrow is off. Will send a new load.",
+    "expected": {
+      "loadNumber": "55102",
+      "pickupLocation": "Tulsa",
+      "pickupTime": "tomorrow",
+      "deliveryLocation": null,
+      "deliveryTime": null,
+      "issue": "other"
+    }
   }
 ]
